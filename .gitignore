@@ -1,0 +1,14 @@
+# CLion / CMake
+.idea/
+cmake-build-*/
+build/
+
+# 编译产物
+*.exe
+*.o
+*.obj
+*.out
+
+# 系统
+.DS_Store
+Thumbs.db
